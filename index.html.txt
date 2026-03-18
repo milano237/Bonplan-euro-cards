@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>BONPLAN EURO CARDS | Retraits DAB & Livraison Europe</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #050505; color: white; scroll-behavior: smooth; }
+        .gold-text { color: #facc15; }
+        .card-glass { background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); }
+        .tg-blue { background-color: #0088cc; }
+        .delivery-badge { background: rgba(255, 255, 255, 0.05); border-left: 3px solid #facc15; }
+        .btn-cmd { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.1); transition: 0.3s; }
+        .btn-cmd:active { transform: scale(0.95); background: #facc15; color: #000; }
+    </style>
+</head>
+<body class="pb-32">
+
+    <nav class="flex items-center justify-between px-6 py-5 sticky top-0 z-50 bg-black/90 border-b border-white/5">
+        <div class="text-xl font-black italic tracking-tighter uppercase">BONPLAN<span class="gold-text"> EURO CARDS</span></div>
+        <div class="flex space-x-2">
+            <a href="https://t.me/+KKcyKDgIZdJmZWU0" class="tg-blue text-white px-3 py-2 rounded-lg font-black text-[10px] uppercase shadow-lg shadow-blue-500/20"><i class="fab fa-telegram mr-1"></i> Canal</a>
+            <a href="https://wa.me/33774042830" class="bg-yellow-500 text-black px-4 py-2 rounded-lg font-black text-[10px] uppercase">Commander</a>
+        </div>
+    </nav>
+
+    <header class="py-12 px-6 text-center">
+        <div class="inline-block px-4 py-1 rounded-full border border-yellow-500/30 text-yellow-500 text-[10px] font-bold uppercase tracking-[0.2em] mb-4">
+            🔥 Meilleures Cartes 2026
+        </div>
+        <h1 class="text-4xl font-black uppercase italic leading-none mb-4 text-white">VOS RETRAITS <br><span class="gold-text text-white">SANS LIMITES</span></h1>
+        <p class="text-gray-400 text-[10px] font-bold uppercase tracking-widest italic opacity-80">France • Allemagne • Suisse • Belgique • DOM 📍💯</p>
+    </header>
+
+    <section class="max-w-4xl mx-auto px-6 mb-16">
+        <div class="card-glass border-2 border-blue-500/30 rounded-[2.5rem] p-8 bg-blue-500/5 text-center">
+            <i class="fab fa-telegram text-5xl text-blue-400 mb-4"></i>
+            <h2 class="text-xl font-black uppercase italic text-blue-400 mb-2">Preuves & Retraits</h2>
+            <p class="text-xs text-gray-300 mb-6 leading-relaxed">Vidéos de retraits en DAB, photos des colis et avis clients. Tout est disponible sur notre canal officiel.</p>
+            <a href="https://t.me/+KKcyKDgIZdJmZWU0" target="_blank" class="block w-full py-4 rounded-2xl bg-blue-500 text-white font-black uppercase text-xs tracking-widest shadow-xl shadow-blue-500/30 hover:bg-blue-400 transition">
+                Rejoindre le Canal Telegram
+            </a>
+        </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto px-4 mb-20 grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="card-glass rounded-3xl p-6 border-l-4 border-l-yellow-500 italic">
+            <div class="flex justify-between items-start mb-4 uppercase italic">
+                <span class="text-[10px] font-black gold-text">Classic Visa Phœnix</span>
+                <span class="text-2xl font-black">300€</span>
+            </div>
+            <p class="text-[11px] font-bold text-gray-400 uppercase mb-4">Plafond: 5.000€ • Retrait: 750€/j • 45j</p>
+            <a href="https://wa.me/33774042830?text=Bonjour, je souhaite commander le pack Classic Visa Phœnix (300€)" class="block w-full py-3 btn-cmd rounded-xl text-center text-[10px] font-black uppercase">Commander ce pack</a>
+        </div>
+
+        <div class="card-glass rounded-3xl p-6 border-l-4 border-l-gray-400 italic">
+            <div class="flex justify-between items-start mb-4 uppercase italic">
+                <span class="text-[10px] font-black text-gray-400">Classic Mastercard Ultra</span>
+                <span class="text-2xl font-black">400€</span>
+            </div>
+            <p class="text-[11px] font-bold text-gray-400 uppercase mb-4">Plafond: 6.500€ • Retrait: 800€/j • 60j</p>
+            <a href="https://wa.me/33774042830?text=Bonjour, je souhaite commander le pack Classic Mastercard Ultra (400€)" class="block w-full py-3 btn-cmd rounded-xl text-center text-[10px] font-black uppercase">Commander ce pack</a>
+        </div>
+
+        <div class="card-glass rounded-3xl p-6 border-l-4 border-l-yellow-400 italic">
+            <div class="flex justify-between items-start mb-4 uppercase italic">
+                <span class="text-[10px] font-black gold-text">Gold Mastercard Ultra</span>
+                <span class="text-2xl font-black">500€</span>
+            </div>
+            <p class="text-[11px] font-bold text-gray-400 uppercase mb-4">Plafond: 8.000€ • Retrait: 1.000€/j • 60j</p>
+            <a href="https://wa.me/33774042830?text=Bonjour, je souhaite commander le pack Gold Mastercard Ultra (500€)" class="block w-full py-3 btn-cmd rounded-xl text-center text-[10px] font-black uppercase">Commander ce pack</a>
+        </div>
+
+        <div class="card-glass rounded-3xl p-6 border-l-4 border-l-blue-400 italic">
+            <div class="flex justify-between items-start mb-4 uppercase italic">
+                <span class="text-[10px] font-black text-blue-400">Platinium Mastercard Plus</span>
+                <span class="text-2xl font-black">600€</span>
+            </div>
+            <p class="text-[11px] font-bold text-gray-400 uppercase mb-4">Plafond: 10.000€ • Retrait: 1.200€/j • 90j</p>
+            <a href="https://wa.me/33774042830?text=Bonjour, je souhaite commander le pack Platinium Mastercard Plus (600€)" class="block w-full py-3 btn-cmd rounded-xl text-center text-[10px] font-black uppercase">Commander ce pack</a>
+        </div>
+
+        <div class="card-glass rounded-3xl p-6 border-l-4 border-l-orange-400 italic">
+            <div class="flex justify-between items-start mb-4 uppercase italic">
+                <span class="text-[10px] font-black text-orange-400">Infinity Visa Master Ultra</span>
+                <span class="text-2xl font-black">800€</span>
+            </div>
+            <p class="text-[11px] font-bold text-gray-400 uppercase mb-4">Plafond: 13.000€ • Retrait: 1.600€/j • 90j</p>
+            <a href="https://wa.me/33774042830?text=Bonjour, je souhaite commander le pack Infinity Visa Master Ultra (800€)" class="block w-full py-3 btn-cmd rounded-xl text-center text-[10px] font-black uppercase">Commander ce pack</a>
+        </div>
+
+        <div class="card-glass rounded-3xl p-6 border-l-4 border-l-orange-500 bg-orange-500/5 italic">
+            <div class="flex justify-between items-start mb-4 uppercase italic">
+                <span class="text-[10px] font-black text-orange-500">Infinity Max Ultra</span>
+                <span class="text-2xl font-black">1.000€</span>
+            </div>
+            <p class="text-[11px] font-bold text-gray-400 uppercase mb-4">Plafond: 15.000€ • Retrait: 2.000€/j • 90j</p>
+            <a href="https://wa.me/33774042830?text=Bonjour, je souhaite commander le pack VIP Infinity Max Ultra (1.000€)" class="block w-full py-3 bg-orange-500 text-black rounded-xl text-center text-[10px] font-black uppercase">Commander le Pack VIP</a>
+        </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-6 mb-20">
+        <div class="p-8 rounded-[2.5rem] border border-yellow-500/20 bg-yellow-500/5 mb-8 text-center">
+            <p class="text-[11px] font-black uppercase italic leading-loose text-gray-300">
+                Enfaite ce sont des cartes avec des données bancaires qui vous permettront d'effectuer de nombreux retraits dans n'importe quel distributeur partout en France 🇫🇷et dans les pays de la zone euro et t vous faire du max de tunes et changer de conditions financières avec nous c’est adieu à la galère et oui à la richesse
+            </p>
+        </div>
+
+        <div class="space-y-8 text-[11px] font-bold uppercase italic tracking-wide text-gray-300">
+            <div class="border-l-2 border-yellow-500 pl-4">
+                <h3 class="gold-text font-black mb-3 italic">*Comment passer la commande?*</h3>
+                <p>➡️ De combien avez-vous besoin (quantité)</p>
+                <p>➡️ Nom et prénom</p>
+                <p>➡️ Adresse email</p>
+                <p>➡️ Adresse de livraison</p>
+            </div>
+
+            <div class="border-l-2 border-yellow-500 pl-4">
+                <h3 class="gold-text font-black mb-3 italic">Mode de paiements:</h3>
+                <p>➡️ + Vos recharges ou tickets transcash ou pcs de la somme a commandé ou votre paiement par virement bitcoin ou bancaire</p>
+            </div>
+
+            <div class="border-l-2 border-yellow-500 pl-4">
+                <h3 class="gold-text font-black mb-3 italic">*Comment se passe l'envoie?*</h3>
+                <p>Une fois la commande effectuée, nous vous enverrons :</p>
+                <p>⚫ Une preuve d'envoi</p>
+                <p>⚫ Un numéro de suivi</p>
+                <p>⚫ Une preuve de mise en courrier</p>
+                <p>⚫ Livraison sous 24h</p>
+            </div>
+
+            <div class="border-l-2 border-yellow-500 pl-4">
+                <h3 class="gold-text font-black mb-3 italic">*Comment effectuer le retrait après obtenir la carte?*</h3>
+                <p>Comme une carte normal, nos cartes fonctionnent dans tous les distributeurs</p>
+                <p class="mt-2">☑️ Inséré la carte de retrait dans le distributeur</p>
+                <p>☑️ Faudras tapé le code de retrait à 4 chiffres qui sera écrit sur le DOS DE LA CARTE</p>
+                <p>☑️ Validité de la carte à partir du premier retrait</p>
+                <p class="mt-2 font-black text-white italic">Bien</p>
+            </div>
+
+            <div class="text-center pt-4 italic">
+                <p class="gold-text font-black tracking-[0.2em]">WhatsApp: ‪+33 7 74 04 28 30‬</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-10 opacity-30">
+        <p class="text-[8px] font-black uppercase tracking-[0.6em]">BONPLAN EURO CARDS • 2026 • Confidentialité Totale</p>
+    </footer>
+
+    <div class="fixed bottom-6 left-0 w-full px-6 z-50">
+        <a href="https://wa.me/33774042830" class="bg-green-600 text-white p-5 rounded-3xl shadow-2xl flex items-center justify-between border-b-4 border-green-800 active:scale-95 transition-transform">
+            <div class="flex items-center space-x-3">
+                <i class="fab fa-whatsapp text-3xl"></i>
+                <div class="text-left">
+                    <p class="font-black text-lg uppercase italic tracking-tighter leading-none">COMMANDER VIA WHATSAPP</p>
+                    <p class="text-[8px] font-bold uppercase tracking-widest mt-1 italic">BONPLAN EURO CARDS : Livraison 24h/48h</p>
+                </div>
+            </div>
+            <i class="fas fa-chevron-right opacity-50 text-xs"></i>
+        </a>
+    </div>
+
+</body>
+</html>
